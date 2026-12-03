@@ -1,6 +1,6 @@
 # Efficient Simulation of Texture Evolution using Optimal Sampling
 
-R. Hielscher, E. Wünsche, TU Bergakademie Freiberg
+R. Hielscher, E. Wünsche
 
 This folder contains the MATLAB scripts that produce the figures and the
 tables of the paper. The figures themselves are not included; every script
@@ -18,14 +18,15 @@ optimal and with an optimal weighted sample (Figure 10), and the harmonic route
 (Figure 3) side by side
 (`PlasticityMagnesium/PlasticityMagnesium.m`, `PlasticityMagnesium/make_video.sh`):
 
-[PlasticityMagnesium/DeforMg.mp4](PlasticityMagnesium/DeforMg.mp4)
+https://github.com/user-attachments/assets/b0d4c75b-b727-424d-a682-2d6f64d81d79
 
 Second, olivine under single slip, starting from the uniform ODF. The video
 compares the analytic solution with the particle route with a random sample,
 the particle route with an optimal sample and the harmonic route
 (Figure 12; `PlasticityOlivine/PlasticityOlivine.m`, `PlasticityOlivine/make_video.sh`):
 
-[PlasticityOlivine/DeforOl.mp4](PlasticityOlivine/DeforOl.mp4)
+https://github.com/user-attachments/assets/d7eb3b34-32ff-4d42-a9e7-5e3b96929397
+
 
 ## Requirements
 
