@@ -2,7 +2,7 @@ MTEX scripts for the paper
 
 ## Parent grain reconstruction by energy minimisation
 
-by Ralf Hielscher, arXiv, 2026
+by Ralf Hielscher, [arXiv:2612.43864](https://arxiv.org/abs/2612.43864), 2026
 
 To run the scripts at least [MTEX 7.3](https://mtex-toolbox.github.io/download) has to be installed. Every script runs from this
 folder and saves its figures into `figures/`.
@@ -24,7 +24,7 @@ beside the scripts
   `ReconstructedContinuousSCMVCrystal.ctf` and `ReconstructedContinuousSCMVMTex.ctf` of Taylor et al.,
   https://doi.org/10.5281/zenodo.8348372 (CC BY 4.0), there in the folder
   `Continuous Cooling Bainite (SCMV)/Specific maps used for paper`,
-- figures 6 and 7: the unpacked files `maps.zip` and `programs.zip` of https://doi.org/10.5281/zenodo.25694286 (CC BY 4.0).
-  Figure 7 needs `programs.zip` only.
+- figures 6 and 7: the unpacked files `maps.zip` (CC BY 4.0) and `programs.zip` (tables CC BY 4.0, programs GPL 3 or later) of
+  https://doi.org/10.5281/zenodo.25694286. Figure 7 needs `programs.zip` only.
 
 The tables of the paper come from the programs in the second record.
